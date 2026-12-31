@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folio — The certificate studio</title><meta name="description" content="Create and personalize beautiful certificates. Choose a design, add your details, and export print-ready PDF or PNG files.">
+<meta name="theme-color" content="#f6f6f8"><link rel="icon" href="folio-mark.svg"><link rel="stylesheet" href="folio.css">
+<script src="folio-engine.js" defer></script><script src="folio-app.js" defer></script></head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="topbar">
+  <nav class="navigation" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="Folio home"><span class="brand-mark"><i></i><i></i><i></i></span>folio<span class="wordmark-dot">.</span></a>
+    <div class="nav-links" id="main-navigation"><a href="#templates">Templates</a><a href="#workflow">How it works</a><a href="#features">Features</a><a href="#faq">FAQ</a></div>
+    <div class="nav-actions"><a class="draft-link" href="#studio">Your studio</a><a class="button button-primary nav-cta" href="#studio">Create certificate <span aria-hidden="true">↗</span></a><button class="menu-button" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button></div>
+  </nav>
+</header>
+<main id="main">
+<div id="landing">
+  <section class="hero page-width" id="home">
+    <div class="hero-copy">
+      <a href="#templates" class="announcement"><span class="tiny-swatch"><i></i><i></i><i></i></span> Eight original designs <span aria-hidden="true">→</span></a>
+      <h1>Certificates<br>worth <span>keeping.</span></h1>
+      <p class="hero-description">Celebrate the work behind every achievement. Make beautifully personalized certificates, from your first recipient to an entire graduating class.</p>
+      <div class="hero-actions"><a class="button button-primary button-big" href="#studio">Start creating <span aria-hidden="true">↗</span></a><a class="button button-secondary button-big" href="#templates">Browse designs <span aria-hidden="true">→</span></a></div>
+      <div class="hero-availability"><span class="status-dot"></span> Free to use · No account needed · PDF and PNG</div>
+    </div>
+    <div class="hero-product" aria-label="Interactive certificate design preview">
+      <div class="product-orbit" aria-hidden="true"></div>
+      <div class="product-top">
+        <span><i class="status-dot"></i> Folio studio</span>
+        <span class="product-controls"><i></i><i></i><i></i></span>
+      </div>
+      <div class="product-viewport"><div class="product-grid" aria-hidden="true"></div>
+        <div class="hero-paper back-paper"><canvas data-hero-back="prism" aria-hidden="true"></canvas></div>
+        <div class="hero-paper middle-paper"><canvas data-hero-back="meridian" aria-hidden="true"></canvas></div>
+        <div class="hero-paper front-paper" id="hero-paper"><canvas id="hero-certificate" role="img" aria-label="Laurel certificate sample"></canvas></div>
+        <div class="floating-control" aria-hidden="true"><span class="floating-icon">✓</span><div><strong>Ready to print</strong><small>A4 · High resolution</small></div></div>
+      </div>
+      <div class="product-bottom"><div><strong id="hero-template-name">Laurel</strong><span id="hero-template-style">Heritage formal</span></div><div class="hero-chooser" role="group" aria-label="Preview designs"><button type="button" data-demo="laurel" aria-pressed="true" title="Laurel"></button><button type="button" data-demo="meridian" aria-pressed="false" title="Meridian"></button><button type="button" data-demo="atelier" aria-pressed="false" title="Atelier"></button><button type="button" data-demo="noir" aria-pressed="false" title="Noir"></button></div><button class="mini-open" id="hero-open" type="button">Customize <span aria-hidden="true">↗</span></button></div>
+    </div>
+  </section>
+  <div class="format-bar page-width"><div><span class="format-icon">✦</span><strong>8</strong><span>original templates</span></div><div><span class="format-icon">▣</span><strong>3</strong><span>paper formats</span></div><div><span class="format-icon">⇣</span><strong>PDF / PNG</strong><span>high-resolution export</span></div><div><span class="format-icon">≋</span><strong>CSV</strong><span>batch certificates</span></div></div>
+
+  <section class="templates-section page-width" id="templates">
+    <div class="section-header reveal"><div><p class="eyebrow"><span></span> The collection</p><h2>Find your own<br><em>way to recognize.</em></h2></div><p>Eight thoughtfully designed layouts for academic, professional and creative milestones. Every detail can be personalized.</p></div>
+    <div class="gallery-toolbar reveal"><div class="segmented" role="group" aria-label="Filter templates"><button type="button" data-filter="All" aria-pressed="true">All designs <span>8</span></button><button type="button" data-filter="Academic" aria-pressed="false">Academic</button><button type="button" data-filter="Professional" aria-pressed="false">Professional</button><button type="button" data-filter="Creative" aria-pressed="false">Creative</button></div><span class="gallery-count" id="gallery-count">8 templates</span></div>
+    <div class="gallery" id="template-gallery" aria-label="Certificate templates"></div>
+  </section>
+
+  <section class="dark-section" id="workflow"><div class="page-width">
+    <div class="dark-intro reveal"><p class="eyebrow"><span></span> Your certificate workflow</p><h2>From an achievement<br>to a <em>finished document.</em></h2><p>Pick a design, make it yours, and export. The studio stays with you from the first edit to the final PDF.</p><a class="button button-light" href="#studio">Open the studio <span aria-hidden="true">↗</span></a></div>
+    <div class="workflow-tabs reveal" role="group" aria-label="Certificate workflow preview"><button type="button" data-flow="personalize" aria-pressed="true"><span>01</span> Personalize</button><button type="button" data-flow="brand" aria-pressed="false"><span>02</span> Add your brand</button><button type="button" data-flow="batch" aria-pressed="false"><span>03</span> Export in bulk</button></div>
+    <div class="workflow-stage reveal">
+      <div class="flow-details"><span class="flow-counter" id="flow-counter">01 / 03</span><h3 id="flow-title">Make it personal.</h3><p id="flow-description">Enter the name, achievement, issuer, and date. Watch your certificate update immediately, with type that scales to fit.</p><ul id="flow-list"><li>Live typesetting</li><li>Custom titles and messages</li><li>Reference numbers</li></ul><a href="#studio" class="flow-link">Try it in the studio <span aria-hidden="true">↗</span></a></div>
+      <div class="flow-visual" id="flow-visual"></div>
+    </div>
+    <div class="workflow-caption"><span><span class="status-dot"></span> Everything runs in your browser.</span><span>No upload needed for editing or exporting.</span></div>
+  </div></section>
+
+  <section class="feature-section page-width" id="features">
+    <div class="section-header reveal"><div><p class="eyebrow"><span></span> Designed for the details</p><h2>More than<br><em>a template picker.</em></h2></div><p>Powerful enough for a cohort, simple enough for a single thank-you.</p></div>
+    <div class="feature-grid">
+      <article class="feature-card feature-large reveal"><div class="feature-illustration"><div class="file-stack"><div class="file-sheet file-back"></div><div class="file-sheet file-front"><span class="file-glyph">PDF</span><span class="file-lines"><i></i><i></i><i></i></span><div class="file-label"><span>certificate.pdf</span><b>✓</b></div></div></div><span class="illustration-chip">High resolution</span></div><div><h3>Print-ready exports</h3><p>Download a PDF or a high-resolution PNG. Choose A4 landscape, US Letter, or A4 portrait.</p></div></article>
+      <article class="feature-card reveal"><div class="feature-illustration color-illustration"><div class="swatch-stack"><i></i><i></i><i></i><i></i><i></i></div><div class="palette-chip"><span></span> Custom accent</div></div><div><h3>Made to match</h3><p>Pick your accent color and add your organization's logo and signature.</p></div></article>
+      <article class="feature-card reveal"><div class="feature-illustration save-illustration"><div class="save-chip"><span class="save-check">✓</span><span><b>Draft saved</b><small>On this device</small></span></div><div class="save-progress"><i></i></div></div><div><h3>Pick up where you left off</h3><p>Local autosave keeps your current design in the browser between visits.</p></div></article>
+      <article class="feature-card feature-wide reveal"><div class="feature-illustration batch-illustration"><div class="batch-sheet"><div><span>Recipient</span><span>Status</span></div><div><span>Alex Morgan</span><b>Ready</b></div><div><span>Sam Rivera</span><b>Ready</b></div><div><span>Jamie Chen</span><b>Ready</b></div></div><div class="batch-card">⇣ <b>Multi-page PDF</b></div></div><div><h3>One design, a whole class</h3><p>Upload or paste a CSV with recipient details and download up to 100 certificates in a single PDF. No repetitive editing.</p></div></article>
+    </div>
+  </section>
+  <section class="faq-section page-width" id="faq"><div class="faq-heading reveal"><p class="eyebrow"><span></span> FAQ</p><h2>Good to know.</h2><p>Everything you need before you create.</p></div><div class="faq-list reveal">
+    <details><summary>Do I need an account to create certificates?<span></span></summary><p>No. The studio works in your browser and lets you create and export certificates without registering.</p></details>
+    <details><summary>Can I use my own logo and signature?<span></span></summary><p>Yes. Upload a logo or signature as PNG, JPG, or WebP in the editor. They stay on your device and appear on your exported certificates.</p></details>
+    <details><summary>Can I generate certificates for multiple recipients?<span></span></summary><p>Yes. Import or paste a spreadsheet exported as CSV. Add recipient names and optional achievement, issuer, date, reference, or description columns. Export up to 100 pages at a time.</p></details>
+    <details><summary>What formats can I download?<span></span></summary><p>Individual certificates can be downloaded as high-resolution PNG or PDF. Batch exports generate a single multi-page PDF.</p></details>
+    <details><summary>Does a Folio reference prove that a certificate is authentic?<span></span></summary><p>No. Folio creates the document only. An optional reference helps the issuer track it, but authenticity must be confirmed by the issuing organization. This hosted studio does not provide a verification registry.</p></details>
+  </div></section>
+  <section class="final-cta page-width reveal"><div><span class="mini-brand"><i></i><i></i><i></i></span><h2>Make someone's<br>hard work visible.</h2><p>Choose a template and get started in seconds.</p><a class="button button-primary button-big" href="#studio">Create a certificate <span aria-hidden="true">↗</span></a></div><div class="final-art" aria-hidden="true"><canvas data-final="ivory"></canvas><canvas data-final="verdant"></canvas><canvas data-final="prism"></canvas></div></section>
+  <footer class="footer page-width"><a class="brand" href="#home"><span class="brand-mark"><i></i><i></i><i></i></span>folio<span class="wordmark-dot">.</span></a><div><a href="#templates">Templates</a><a href="#features">Features</a><a href="#studio">Studio</a><a href="#faq">FAQ</a></div><span>Built by Kazo · Local-first certificate studio</span></footer>
+</div>
+
+<section class="studio page-width" id="studio-view" hidden aria-label="Certificate editor">
+  <div class="studio-heading"><div><a class="back-link" href="#templates">← All templates</a><h1>Certificate studio<span>.</span></h1><p>Make the details your own.</p></div><div class="studio-heading-actions"><span class="draft-status" id="draft-status"><i class="status-dot"></i> Draft ready</span><button class="button button-secondary" id="reset-draft" type="button">Reset draft</button></div></div>
+  <div class="studio-layout">
+    <form id="editor" class="editor-panel" autocomplete="off" novalidate>
+      <div class="panel-heading"><h2>Design & details</h2><span>Live preview</span></div>
+      <div class="editor-section">
+        <h3>Template</h3><div class="template-select-wrap"><label class="field-label" for="template">Certificate design</label><select id="template" name="template"></select></div>
+        <div class="form-row"><label>Accent color<span class="color-input"><input type="color" name="accent" aria-label="Accent color"><span id="accent-value"></span></span></label><label>Paper format<select name="size"><option value="a4">A4 landscape</option><option value="letter">US Letter</option><option value="portrait">A4 portrait</option></select></label></div>
+      </div>
+      <div class="editor-section">
+        <h3>Certificate content</h3><label>Title<input name="title" maxlength="80" placeholder="Certificate of Completion" required></label>
+        <label>Recipient name<input name="recipient" maxlength="100" placeholder="Alex Morgan" required></label>
+        <label>Achievement / course<input name="achievement" maxlength="120" placeholder="Creative Computing" required></label>
+        <label>Issued by<input name="issuer" maxlength="100" placeholder="Studio Academy" required></label>
+        <label>Personal message <span class="optional">Optional</span><textarea name="description" maxlength="240" rows="3" placeholder="In recognition of your dedication and accomplishment."></textarea></label>
+        <div class="form-row"><label>Issue date<input name="date" type="date" required></label><label>Reference <span class="optional">Optional</span><input name="reference" maxlength="60" placeholder="CERT-001"></label></div>
+      </div>
+      <div class="editor-section">
+        <h3>Identity & signature</h3><div class="form-row"><label>Signatory name<input name="signature" maxlength="70" placeholder="Jordan Lee"></label><label>Signatory role<input name="role" maxlength="70" placeholder="Program Director"></label></div>
+        <div class="asset-row"><label class="asset-upload"><span class="upload-symbol">＋</span><strong>Upload logo</strong><small>PNG, JPG or WebP</small><input id="logo-input" type="file" accept="image/png,image/jpeg,image/webp"></label><label class="asset-upload"><span class="upload-symbol">＋</span><strong>Upload signature</strong><small>PNG, JPG or WebP</small><input id="signature-input" type="file" accept="image/png,image/jpeg,image/webp"></label></div>
+        <div id="asset-status" class="asset-status" aria-live="polite"></div>
+      </div>
+      <div class="editor-section batch-editor"><details id="batch-details"><summary><strong>Batch certificates</strong><span>＋</span></summary><p>Paste a CSV or upload a file. Use recipient names and optional achievement, issuer, date, reference and description columns.</p><button type="button" class="inline-action" id="download-sample">Download sample CSV ↗</button><label class="csv-upload">Upload CSV<input id="csv-file" type="file" accept=".csv,text/csv"></label><label>CSV data<textarea id="csv-text" rows="5" placeholder="recipient,achievement,reference&#10;Alex Morgan,Creative Computing,CERT-001"></textarea></label><div class="batch-feedback" id="batch-feedback" role="status">No recipients loaded.</div><button type="button" class="button button-primary export-button" id="batch-export" disabled>Generate batch PDF <span>→</span></button><a class="button button-secondary batch-download" id="batch-download" hidden download>Download batch PDF ⇣</a></details></div>
+    </form>
+    <div class="preview-panel">
+      <div class="preview-toolbar"><div><span class="status-dot"></span><strong>Live preview</strong><span id="print-size">A4 landscape</span></div><div class="zoom-control" aria-label="Preview scale"><button type="button" id="zoom-minus" aria-label="Zoom out">−</button><span id="zoom-label">100%</span><button type="button" id="zoom-plus" aria-label="Zoom in">+</button></div></div>
+      <div class="preview-surface" id="preview-surface"><div class="canvas-wrap" id="canvas-wrap"><canvas id="certificate-canvas" role="img" aria-label="Your certificate preview"></canvas></div></div>
+      <div class="export-toolbar"><div><strong id="preview-template-name">Laurel</strong><span>Print-ready · 3508 × 2480 px</span></div><div class="export-actions"><button type="button" class="button button-secondary" id="png-export">PNG <span>⇣</span></button><button type="button" class="button button-primary" id="pdf-export">Download PDF <span>⇣</span></button></div></div>
+      <div class="editor-note"><span>ⓘ</span><p>Preview examples are placeholders. Enter your own recipient, achievement and issuer before exporting. Uploaded assets and drafts stay in your browser.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="script-note">Folio requires JavaScript to preview and export certificate designs.</p></noscript>
+</body>
+</html>

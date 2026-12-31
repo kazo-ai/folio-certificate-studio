@@ -1,0 +1,8 @@
+# Local credentials and generated files
+.env
+.env.*
+node_modules/
+.vercel/
+dist/
+.DS_Store
+*.log

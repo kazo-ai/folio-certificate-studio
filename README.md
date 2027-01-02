@@ -6,6 +6,14 @@
   <p><a href="https://kazo-folio-studio.vercel.app/#studio"><strong>Open the live studio ↗</strong></a> · <a href="https://kazo-folio-studio.vercel.app/#templates">Browse the collection</a></p>
 </div>
 
+## Highlight reel
+
+[![Folio animated highlight reel: the landing page, certificate gallery and live editor](https://raw.githubusercontent.com/kazo-ai/kazo-portfolio/84105c6b3f425b20de136b0d873b334148f39bde/docs/reels/folio-highlight.gif)](https://kazo-folio-studio.vercel.app/)
+
+*10.5-second loop of the deployed studio with example certificate details.* [Explore the live studio ↗](https://kazo-folio-studio.vercel.app/#studio)
+
+### Example exported certificate
+
 ![An exported Laurel certificate with fictional example data](docs/laurel-sample.png)
 
 *Example output from the live Folio studio, using fictional recipient and issuer details.*
